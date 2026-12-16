@@ -22,17 +22,17 @@ Lastly, osu!web needs to be configured to use redis-based session.
 
 ## Run
 
-1. `yarn`
-2. `yarn build`
-3. `yarn serve`
+1. `npm i`
+2. `npm run build`
+3. `npm run serve`
 
 ## Development
 
-Watch and rebuild automatically with `yarn watch`. The server doesn't auto-restart though.
+Watch and rebuild automatically with `npm run watch`. The server doesn't auto-restart though.
 
 ### Code linting (style check)
 
-Run `yarn lint --fix` and additionally do manual fixes if needed.
+Run `npm run lint --fix` and additionally do manual fixes if needed.
 
 ### Testing
 
@@ -47,7 +47,7 @@ To build:
 
 To run, the following items need to be passed to the container:
 - environment variables: either directly using docker command or bind mount to `/app/.env`
-- oauth public key: bind mount to `/app/oauth-public.key`
+- oauth public key: either directly using `PASSPORT_PUBLIC_KEY` env or bind mount to `/app/oauth-public.key`
 - listening port: for the host
 
 Make sure the files are globally readable as the container process runs as limited privilege user
